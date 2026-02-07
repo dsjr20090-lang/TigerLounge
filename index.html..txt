@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiger Lounge</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; color:#2a2a2a; }
+    header { background:#1a1a1a; color:#f7cc66; padding:40px 20px; text-align:center; }
+    nav { display:flex; justify-content:center; gap:20px; background:#111; padding:10px 0; }
+    nav a { color:#fff; text-decoration:none; font-weight:bold; }
+    .container { padding:20px; max-width:1000px; margin:auto; }
+    .hero { background-image:url('hero.jpg'); background-size:cover; background-position:center; height:350px; display:flex; align-items:center; justify-content:center; color:#fff; text-shadow:0 0 10px #000; }
+    .hero h1 { font-size:3rem; }
+    h2 { margin-top:40px; border-bottom:2px solid #ddd; padding-bottom:10px; }
+    .menu-section { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .menu-item { padding:10px 0; border-bottom:1px solid #eee; }
+    .footer { background:#111; color:#ccc; text-align:center; padding:20px; margin-top:40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tiger Lounge</h1>
+  <p>Modern Comfort Food • Brunch • Coffee • Great Drinks</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#menu">Menu</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Welcome to Tiger Lounge</h1>
+</section>
+
+<div class="container">
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Tiger Lounge is a warm, friendly place for brunch, freshly brewed coffee, and relaxed meals
+      with friends or family. Inspired by independent cafes with hearty daytime dishes and a laid‑back atmosphere,
+      we serve high‑quality comfort food with a twist, alongside excellent drinks and cosy vibes. :contentReference[oaicite:1]{index=1}
+    </p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="menu-section">
+
+      <div>
+        <h3>Brunch & Breakfast</h3>
+        <div class="menu-item"><strong>Poached Eggs on Sourdough</strong> – with smashed avocado & homemade beans</div>
+        <div class="menu-item"><strong>Full English Brunch</strong> – with artisan bacon, sausage & slow roasted tomatoes</div>
+        <div class="menu-item"><strong>Smashed Avocado Toast</strong> – with feta & herbs</div>
+      </div>
+
+      <div>
+        <h3>Lunch & Small Plates</h3>
+        <div class="menu-item"><strong>Sweet Potato & Chorizo Hash</strong> – with poached eggs</div>
+        <div class="menu-item"><strong>Spiced Chickpea Wrap</strong> – with fresh greens</div>
+        <div class="menu-item"><strong>Sausage or Bacon BAP</strong> – served with toppings</div>
+      </div>
+
+      <div>
+        <h3>Drinks</h3>
+        <div class="menu-item"><strong>Flat White Coffee</strong></div>
+        <div class="menu-item"><strong>Loose Leaf Tea</strong></div>
+        <div class="menu-item"><strong>Fresh Juices</strong></div>
+      </div>
+
+      <div>
+        <h3>Cocktails & Wine</h3>
+        <div class="menu-item"><strong>Tiger’s Espresso Martini</strong></div>
+        <div class="menu-item"><strong>Classic Aperol Spritz</strong></div>
+        <div class="menu-item"><strong>House Red / White Wine</strong></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Photos of our dishes, drinks, and interior coming soon!</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact & Reservations</h2>
+    <p>📍 Location: 6-8 Tiger Lane, Your City, UK</p>
+    <p>📞 Phone: +44 01200 374040</p>
+    <p>⏰ Opening Hours: 09:00 – 23:00 (Fri–Sat), 09:00 – 17:00 (Sun–Thu)</p>
+    <p>🌐 Follow us on socials or book a table today!</p>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <p>&copy; 2026 Tiger Lounge — Inspired by independent local cafes and lounges.</p>
+</footer>
+
+</body>
+</html>
